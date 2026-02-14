@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta Especial para la Maestra Dulce</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Georgia', serif;
+    background: linear-gradient(120deg,#ffe6f0,#fff0f5,#fde2ff);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+/* Fondo con corazones animados */
+.corazon{
+    position:absolute;
+    bottom:-40px;
+    font-size:18px;
+    animation: flotar linear infinite;
+    opacity:0.6;
+}
+
+@keyframes flotar{
+    0%{transform:translateY(0) scale(1) rotate(0deg);}
+    100%{transform:translateY(-110vh) scale(1.5) rotate(360deg); opacity:0;}
+}
+
+.corazon:nth-child(1){left:5%; animation-duration:8s; color:#ff4d88;}
+.corazon:nth-child(2){left:20%; animation-duration:10s; color:#ff99cc;}
+.corazon:nth-child(3){left:35%; animation-duration:7s; color:#ff66a3;}
+.corazon:nth-child(4){left:55%; animation-duration:11s; color:#ff4d88;}
+.corazon:nth-child(5){left:75%; animation-duration:9s; color:#ff80bf;}
+.corazon:nth-child(6){left:90%; animation-duration:12s; color:#ff3399;}
+
+/* Carta */
+.carta{
+    width:85%;
+    max-width:1000px;
+    background:white;
+    border-radius:25px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.25);
+    padding:50px;
+    display:flex;
+    gap:40px;
+    position:relative;
+    z-index:2;
+    transition:transform 0.4s ease;
+}
+
+.carta:hover{
+    transform:scale(1.02);
+}
+
+/* Texto */
+.texto{
+    flex:2;
+}
+
+h1{
+    color:#c2185b;
+    margin-bottom:5px;
+}
+
+.subtitulo{
+    color:#777;
+    margin-bottom:25px;
+    font-size:18px;
+}
+
+.mensaje{
+    font-size:18px;
+    line-height:1.8;
+    color:#333;
+    text-align:justify;
+}
+
+/* Imagen */
+.imagen{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    border-left:3px solid #f8bbd0;
+    padding-left:30px;
+}
+
+.imagen img{
+    width:100%;
+    max-width:250px;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+    transition:transform 0.4s ease;
+}
+
+.imagen img:hover{
+    transform:scale(1.08);
+}
+
+.imagen p{
+    margin-top:15px;
+    font-style:italic;
+    color:#999;
+    text-align:center;
+}
+
+footer{
+    margin-top:30px;
+    font-size:15px;
+    color:#666;
+}
+
+@media(max-width:800px){
+    .carta{
+        flex-direction:column;
+        text-align:center;
+    }
+    .imagen{
+        border-left:none;
+        border-top:3px solid #f8bbd0;
+        padding-left:0;
+        padding-top:20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Corazones -->
+<div class="corazon">❤</div>
+<div class="corazon">❤</div>
+<div class="corazon">❤</div>
+<div class="corazon">❤</div>
+<div class="corazon">❤</div>
+<div class="corazon">❤</div>
+
+<div class="carta">
+
+<div class="texto">
+    <h1>Feliz Día del Amor y la Amistad</h1>
+    <p class="subtitulo">Para una maestra que deja huella</p>
+
+    <div class="mensaje">
+        <p><strong>Querida maestra Dulce:</strong></p>
+
+        <p>
+        Hoy celebramos el amor y la amistad, pero también celebramos la vocación.
+        A su corta edad ha logrado grandes cosas que muchos tardan años en alcanzar.
+        Su compromiso, disciplina y pasión por enseñar reflejan una madurez profesional admirable.
+        </p>
+
+        <p>
+        Su forma de enseñar es diferente. No se limita a explicar temas, usted inspira.
+        Convierte cada clase en un espacio donde aprender se siente cercano, dinámico y significativo.
+        Gracias a esa autenticidad, ha logrado algo invaluable: el cariño y respeto genuino de sus alumnos.
+        </p>
+
+        <p>
+        Gracias por innovar, por creer en cada uno de nosotros y por demostrar
+        que la educación puede tocar el corazón tanto como la mente.
+        </p>
+
+        <footer>
+            Con admiración y cariño
+        </footer>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>
